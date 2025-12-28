@@ -1,0 +1,23 @@
+{
+  "name": "flowbit-memory-layer",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+  "demo": "node --loader ts-node/esm src/demoRunner.ts",
+  "reinforce": "node --loader ts-node/esm src/demoReinforcement.ts"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "sqlite3": "^5.1.7",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/sqlite3": "^3.1.11",
+    "ts-node": "^10.9.2"
+  }
+}
